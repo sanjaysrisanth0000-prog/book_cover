@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LAMP P0WER CALCULATOR</title>
+ <style>
+        body {
+            background-color:rgba(4, 158, 219, 0.225);
+            color: rgb(0, 0, 0);
+        }
+
+        label {
+            display: inline-block;
+            color: rgb(0, 0, 0);
+            width: 200px;
+        }
+        input {
+            margin-bottom: 10px;
+            margin-left: 20px;
+            color: rgb(0, 0, 0);
+        }
+        .container {
+            position: relative;
+            align-content: center;
+        }
+      
+    </style>
+</head>
+
+
+
+<body>
+    <div class="container">
+
+
+    <h2>Power of Lamp Filament</h2>
+
+    <label>Intensity (I): </label>
+    <input type="number" id="intensity">
+    <br>
+    <br>
+    <label>Resistance (R): </label>
+    <input type="number" id="resistance">
+    <br>
+    <br>
+
+    <button onclick="calculatePower()">Calculate Power</button>
+    <h3 id="result"></h3>
+
+    <script>
+        function calculatePower() {
+            let I = Number(document.getElementById("intensity").value);
+            let R = Number(document.getElementById("resistance").value);
+
+            let P= I*I*R; 
+
+            document.getElementById("result").innerHTML = "Power = " + P + " watts";
+        }
+    </script>
+    </div>
+</body>
+</html>
